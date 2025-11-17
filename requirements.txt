@@ -1,0 +1,9 @@
+fastapi[standard]
+uvicorn[standard]
+python-dotenv
+llama-index
+llama-index-readers-llama-parse
+llama-index-vector-stores-qdrant
+qdrant-client
+llama-index-llms-google-genai
+llama-index-embeddings-google-genai
